@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- The marketing site is one long scrolling page (`src/routes/index.tsx`) built from section components in `src/components/site/`; the user explicitly asked for smooth scrolling between sections, so in-page anchors are intended here.
+- Section ids and all site copy/data (services, gallery, process, demo testimonials, demo contact) live in `src/lib/site-data.ts`; link to sections only through `SectionLink` so links also work from other pages.
+- Contact form validation lives in `src/lib/contact-schema.ts` (covered by `src/test/contact-schema.test.ts`); the form is demo-only and sends nothing.
